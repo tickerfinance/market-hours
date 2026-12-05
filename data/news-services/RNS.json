@@ -14,7 +14,7 @@
   ],
   "coverage": {
     "from": "2019-01-01",
-    "through": "2028-12-31"
+    "through": "2029-12-31"
   },
   "sources": [],
   "earlyCloses": [
@@ -150,6 +150,26 @@
     },
     {
       "date": "2027-12-31",
+      "sessions": [
+        {
+          "phase": "open",
+          "start": "07:00",
+          "end": "13:30"
+        }
+      ]
+    },
+    {
+      "date": "2029-12-24",
+      "sessions": [
+        {
+          "phase": "open",
+          "start": "07:00",
+          "end": "13:30"
+        }
+      ]
+    },
+    {
+      "date": "2029-12-31",
       "sessions": [
         {
           "phase": "open",
